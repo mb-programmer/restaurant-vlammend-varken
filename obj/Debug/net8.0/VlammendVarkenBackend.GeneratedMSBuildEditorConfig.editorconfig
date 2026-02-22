@@ -1,0 +1,67 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.RootNamespace = VlammendVarkenBackend
+build_property.RootNamespace = VlammendVarkenBackend
+build_property.ProjectDir = C:\Users\deepsilver\Desktop\restaurant-vlammend-varken\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\deepsilver\Desktop\restaurant-vlammend-varken
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/deepsilver/Desktop/restaurant-vlammend-varken/Views/Gast/Allergenen/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdFxBbGxlcmdlbmVuXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/deepsilver/Desktop/restaurant-vlammend-varken/Views/Gast/Bestellingen/Overzicht/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdFxCZXN0ZWxsaW5nZW5cT3ZlcnppY2h0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/deepsilver/Desktop/restaurant-vlammend-varken/Views/Gast/Bestellingen/Tafels/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdFxCZXN0ZWxsaW5nZW5cVGFmZWxzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/deepsilver/Desktop/restaurant-vlammend-varken/Views/Gast/Gerechten/Hoofdgerechten/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdFxHZXJlY2h0ZW5cSG9vZmRnZXJlY2h0ZW5cRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/deepsilver/Desktop/restaurant-vlammend-varken/Views/Gast/Gerechten/Hoofdgerechten/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdFxHZXJlY2h0ZW5cSG9vZmRnZXJlY2h0ZW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/deepsilver/Desktop/restaurant-vlammend-varken/Views/Gast/Gerechten/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdFxHZXJlY2h0ZW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/deepsilver/Desktop/restaurant-vlammend-varken/Views/Gast/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/deepsilver/Desktop/restaurant-vlammend-varken/Views/Personeel/Bestellingen/Details/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGVyc29uZWVsXEJlc3RlbGxpbmdlblxEZXRhaWxzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/deepsilver/Desktop/restaurant-vlammend-varken/Views/Personeel/Bestellingen/Overzicht/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGVyc29uZWVsXEJlc3RlbGxpbmdlblxPdmVyemljaHRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 

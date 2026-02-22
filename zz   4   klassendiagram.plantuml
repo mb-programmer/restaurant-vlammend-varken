@@ -1,0 +1,93 @@
+@startuml
+  ' UML Diagram gebaseerd op het LGS-model
+  ' bijgewerkt op 2025-06-15
+
+  ' Layout en stijl instellingen
+  left to right direction
+  skinparam classAttributeIconSize 0
+
+  ' --- Klassen (Entiteiten) ---
+  class Tafel {
+    + tafel_id: integer <<PK>>
+  }
+  class TafelGroep {
+    + tafelgroep_id: integer <<PK>>
+    + code: string
+    + aantal_personen: integer
+  }
+  class TafelGroepTafel {
+    + tafelgroep_id: integer <<PK,FK>>
+    + tafel_id: integer <<PK,FK>>
+  }
+  class Reservering {
+    + reservering_id: integer <<PK>>
+    + tafel_id: integer <<FK>> (opt)
+    + tafelgroep_id: integer <<FK>> (opt)
+    + tijd: datetime
+    + status: string
+  }
+  class Bestelling {
+    + bestelling_id: integer <<PK>>
+    + reservering_id: integer <<FK>>
+    + besteld_voorgerecht: boolean
+    + besteld_hoofdgerecht: boolean
+    + besteld_nagerecht: boolean
+    + is_volwassen: boolean
+  }
+  class Allergie {
+    + allergie_id: integer <<PK>>
+    + naam: string
+  }
+  class BestellingAllergie {
+    + bestelling_id: integer <<PK,FK>>
+    + allergie_id: integer <<PK,FK>>
+  }
+  class GerechtCategorie {
+    + gerechtcategorie_id: integer <<PK>>
+    + naam: string
+  }
+  class Gerecht {
+    + gerecht_id: integer <<PK>>
+    + gerechtcategorie_id: integer <<FK>>
+    + naam: string
+    + bereidingstijd: integer
+  }
+  class BestellingGerecht {
+    + bestellinggerecht_id: integer <<PK>>
+    + bestelling_id: integer <<FK>>
+    + gerecht_id: integer <<FK>>
+    + serveren_na: integer
+  }
+  class ProductCategorie {
+    + productcategorie_id: integer <<PK>>
+    + naam: string
+  }
+  class Product {
+    + product_id: integer <<PK>>
+    + productcategorie_id: integer <<FK>>
+    + naam: string
+  }
+  class Ingredient {
+    + gerecht_id: integer <<PK,FK>>
+    + product_id: integer <<PK,FK>>
+    + hoeveelheid: decimal
+  }
+
+  ' --- Relaties ---
+  Tafel "1" -- "0..*" TafelGroepTafel
+  TafelGroep "1" -- "0..*" TafelGroepTafel
+  Tafel "1" -- "0..*" Reservering
+  TafelGroep "1" -- "0..*" Reservering
+  note "Een reservering is gekoppeld aan\neither een tafel of tafelgroep (XOR)" as XOR_Res
+  (Reservering, Tafel) .. XOR_Res
+  (Reservering, TafelGroep) .. XOR_Res
+  Reservering "1" -- "1..*" Bestelling
+  Bestelling "1" -- "0..*" BestellingAllergie
+  Allergie "1" -- "0..*" BestellingAllergie
+  Bestelling "1" -- "0..*" BestellingGerecht
+  Gerecht "1" -- "0..*" BestellingGerecht
+  GerechtCategorie "1" -- "0..*" Gerecht
+  Gerecht "1" -- "0..*" Ingredient
+  Product "1" -- "0..*" Ingredient
+  ProductCategorie "1" -- "0..*" Product
+@enduml

@@ -1,0 +1,55 @@
+@startuml
+  ' Diagram wordt van links naar rechts getekend voor een betere leesbaarheid
+  left to right direction
+
+  ' Definieer de actoren
+  actor "Gast" as Gast
+  actor "Ober" as Ober
+  actor "Kok"  as Kok
+
+  ' Definieer het systeem en de (sub) use cases
+  rectangle "Restaurant Bestelsysteem" {
+    usecase "UC01: Inzien digitale menu"                     as UC01
+    usecase "UC02: Inzien overzicht lopende bestellingen"    as UC02
+    usecase "UC03: Inzien details van bestelling"            as UC03
+
+    usecase "(Inzien allergeeninformatie)"                   as UC01_01
+    usecase "(Inzien voorgerecht)"                           as UC01_02
+    usecase "(Inzien hoofdgerecht)"                          as UC01_03
+    usecase "(Inzien nagerecht)"                             as UC01_04
+    usecase "(Verwijderen gekozen gerecht)"                  as UC01_05
+    usecase "(Plaatsen bestelling)"                          as UC01_06
+    usecase "(Toevoegen voorgerecht)"                        as UC01_02_01
+    usecase "(Toevoegen hoogdgerecht)"                       as UC01_03_01
+    usecase "(Aanpassen hoofdgerecht)"                       as UC01_03_02
+    usecase "(Toevoegen nagerecht)"                          as UC01_04_01
+    usecase "(Ophogen levertijd hoofdgerecht met 15 minuten" as UC03_01
+    usecase "(Aftellen levertijd hoofdgerecht"               as UC03_02
+  }
+
+  ' Relaties voor de Gast
+  Gast -- UC01
+
+  ' Relaties tussen de (sub) use cases van de Gast
+  UC01    <.. UC01_01    : <<extend>>
+  UC01    <.. UC01_02    : <<extend>>
+  UC01    <.. UC01_03    : <<extend>>
+  UC01    <.. UC01_04    : <<extend>>
+  UC01    <.. UC01_05    : <<extend>>
+  UC01    <.. UC01_06    : <<extend>>
+  UC01_02 <.. UC01_02_01 : <<extend>>
+  UC01_03 <.. UC01_03_01 : <<extend>>
+  UC01_03 <.. UC01_03_02 : <<extend>>
+  UC01_04 <.. UC01_04_01 : <<extend>>
+
+  ' Relaties voor de Ober
+  Ober -- UC02
+  Ober -- UC03
+
+  Kok -- UC02
+  Kok -- UC03
+
+  ' Relaties tussen de use cases van de Ober
+  UC03    <.. UC03_01    : <<extend>>
+  UC03    <.. UC03_02    : <<extend>>
+@enduml
